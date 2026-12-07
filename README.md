@@ -38,6 +38,8 @@ I also create tech and AI content.
 
 </div>
 
+![Weekly contribution activity](./profile-3d-contrib/activity-graph.svg)
+
 > The taller the building, the busier the day. The skyline is generated automatically every day from my GitHub activity.
 
 ## Get in touch
