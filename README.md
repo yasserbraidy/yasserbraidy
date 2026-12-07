@@ -5,12 +5,15 @@
 **Senior-level Full-Stack Developer** · .NET, Clean Architecture, React & TypeScript
 Based in Lebanon · Open to remote engineering roles
 
+<hr/>
+
 I build enterprise-grade web systems end to end: **.NET backends** designed with Clean Architecture and CQRS, and **React + TypeScript** frontends on top of them. My focus is **systems integration** (connecting internal and third-party systems reliably) and **applied AI** (putting LLM-based features into real products, not demos).
 
 I also create tech and AI content.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yasserbr.dev-0b1220?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yasserbr.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-yasserbraidy-0b1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasserbraidy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yasser%20Albraidy-0b1220?style=for-the-badge)](https://www.linkedin.com/in/yasseralbraidy/)
 
 </div>
 
