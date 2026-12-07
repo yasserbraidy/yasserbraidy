@@ -47,7 +47,7 @@ def fetch_weeks():
     return [
         (w["contributionDays"][0]["date"], sum(d["contributionCount"] for d in w["contributionDays"]))
         for w in weeks
-        if w["contributionDays"]
+        if len(w["contributionDays"]) == 7  # skip the current, still-incomplete week
     ]
 
 
