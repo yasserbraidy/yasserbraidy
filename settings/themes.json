@@ -1,0 +1,71 @@
+[
+  {
+    "type": "normal",
+    "fileName": "theme-neon-cyan.svg",
+    "backgroundColor": "#020617",
+    "foregroundColor": "#e2e8f0",
+    "strongColor": "#67e8f9",
+    "weakColor": "#94a3b8",
+    "radarColor": "#22d3ee",
+    "growingAnimation": true,
+    "contribColors": ["#0b1b2e", "#0e7490", "#06b6d4", "#22d3ee", "#a5f3fc"]
+  },
+  {
+    "type": "normal",
+    "fileName": "theme-sunset.svg",
+    "backgroundColor": "#1a0b12",
+    "foregroundColor": "#ffe8d6",
+    "strongColor": "#fb923c",
+    "weakColor": "#b08a7a",
+    "radarColor": "#fb923c",
+    "growingAnimation": true,
+    "contribColors": ["#2a1520", "#9a3412", "#ea580c", "#fb923c", "#fde047"]
+  },
+  {
+    "type": "normal",
+    "fileName": "theme-violet.svg",
+    "backgroundColor": "#0f0a1f",
+    "foregroundColor": "#ede9fe",
+    "strongColor": "#a78bfa",
+    "weakColor": "#9ca3af",
+    "radarColor": "#a78bfa",
+    "growingAnimation": true,
+    "contribColors": ["#1e1b3a", "#5b21b6", "#7c3aed", "#a78bfa", "#e9d5ff"]
+  },
+  {
+    "type": "normal",
+    "fileName": "theme-gold-black.svg",
+    "backgroundColor": "#0a0a0a",
+    "foregroundColor": "#f5f5f4",
+    "strongColor": "#facc15",
+    "weakColor": "#a8a29e",
+    "radarColor": "#facc15",
+    "growingAnimation": true,
+    "contribColors": ["#1c1c1c", "#854d0e", "#ca8a04", "#facc15", "#fef08a"]
+  },
+  {
+    "type": "normal",
+    "fileName": "theme-github-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#0f172a",
+    "strongColor": "#216e39",
+    "weakColor": "#64748b",
+    "radarColor": "#30a14e",
+    "growingAnimation": true,
+    "contribColors": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]
+  },
+  {
+    "type": "rainbow",
+    "fileName": "theme-rainbow-custom.svg",
+    "backgroundColor": "#00000f",
+    "foregroundColor": "#eeeeff",
+    "strongColor": "rgb(255,200,55)",
+    "weakColor": "#aaaaaa",
+    "radarColor": "rgb(255,200,55)",
+    "growingAnimation": true,
+    "saturation": "50%",
+    "contribLightness": ["20%", "30%", "35%", "40%", "50%"],
+    "duration": "10s",
+    "hueRatio": -7
+  }
+]
