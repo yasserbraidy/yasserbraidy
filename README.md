@@ -34,7 +34,7 @@ I also create tech and AI content.
 
 <div align="center">
 
-![Yasser's contribution skyline](./profile-3d-contrib/profile-night-view.svg)
+![Yasser's contribution skyline](./profile-3d-contrib/profile-night-view.svg?v=20261207)
 
 </div>
 
