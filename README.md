@@ -42,14 +42,14 @@ A production-minded starter where the **.NET API and the React client ship as on
 **Stack:** .NET · React · TypeScript · PostgreSQL · SignalR · Hangfire · Docker
 
 ### [Scraper](https://github.com/yasserbraidy/Scraper)
-A **distributed web scraper** with an authenticated API and a web UI: scalable stateless workers crawl sites described in a config file, and a page is versioned only when its real content changes.
+A **distributed web scraper with cited question answering on top**: scalable stateless workers crawl job sites described in a config file, a page is versioned only when its real content changes, and a second phase lets you ask questions about the crawled data with **RAG and GraphRAG**, every answer carrying citations.
 
-- **Design:** per-site RabbitMQ queues with retry and dead-letter handling; Redis holds the shared "seen" set, a per-domain rate limiter (a site gets its configured requests per second however many workers run) and a robots cache; PostgreSQL stores the results; Clean Architecture and CQRS on .NET.
-- **Responsible crawling:** respects `robots.txt` and per-site politeness limits.
-- **Measured, not claimed:** a benchmark script and a write-up of where the speedup stops (8 workers gave 4.26x in my run, and the report explains why it flattens).
+- **Crawling:** per-site RabbitMQ queues with retry and dead-letter handling; Redis holds the shared "seen" set, a per-domain rate limiter (a site gets its configured requests per second however many workers run) and a robots cache; PostgreSQL stores the results; Clean Architecture and CQRS on .NET. Respects `robots.txt` and per-site politeness limits.
+- **RAG and GraphRAG:** structure-aware chunking, embeddings in pgvector, hybrid keyword + vector retrieval, and a knowledge graph in PostgreSQL (2,109 nodes and 4,161 edges in my run, each edge backed by a quoted span from its source page). Answers carry numbered citations, and the system refuses when the sources do not contain the answer. Model calls run as queued jobs with the same retry and dead-letter handling, cached by content hash, with every call's cost recorded.
+- **Measured, not claimed:** a benchmark and a write-up of where the speedup stops (8 workers gave 4.26x in my run, and the report explains why it flattens), plus a 30-question evaluation of RAG against GraphRAG. In my run plain RAG answered more correctly overall (16 of 26 answerable questions against 11), GraphRAG led only on multi-hop retrieval, and the report traces why instead of hiding it. The gold answers are checked against stored text, not by a human, and the report says so.
 - **Operations:** one `docker compose up`, `--scale worker=N`, an autoscaler script, and documented failure scenarios and known limitations.
 
-**Stack:** .NET · RabbitMQ · Redis · PostgreSQL · React · TypeScript · Docker
+**Stack:** .NET · RabbitMQ · Redis · PostgreSQL + pgvector · OpenAI models · React · TypeScript · Docker
 
 ## My contribution skyline
 
